@@ -1,0 +1,26 @@
+[package]
+name = "hermes-invariant-audit"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+publish = false
+description = "Executable audits of the P56-60 verification checklist: closed-form invariants as tests plus an F-1..F-9 code-smell scanner, with pass-fail reports and denominators."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/SuperInstance/hermes-invariant-audit"
+homepage = "https://github.com/SuperInstance/hermes-invariant-audit"
+readme = "README.md"
+keywords = ["audit", "invariants", "metrics", "reproducibility", "verification"]
+categories = ["science"]
+
+[dependencies]
+
+[lib]
+name = "hermes_invariant_audit"
+path = "src/lib.rs"
+
+[[bin]]
+name = "hermes-invariant-audit"
+path = "src/main.rs"
+
+# Standalone: never pulled into a parent workspace.
+[workspace]
